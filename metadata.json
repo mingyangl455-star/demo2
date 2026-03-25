@@ -1,0 +1,5 @@
+{
+  "name": "HelloTalk CS Copilot",
+  "description": "An AI-powered assistant for HelloTalk Customer Service agents to analyze nationality and language change requests based on strict business rules.",
+  "requestFramePermissions": []
+}
